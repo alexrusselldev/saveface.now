@@ -23,3 +23,7 @@ Crucially, this means you can opt out at any time.
 ## Why would I want to opt out?
 
 With so many different technologies collecting and processing personal data, it is becoming increasingly important to be proactive in protecting it. AI has been accelerating the collection and processing of data, whilst also exposing huge security weaknesses in cybersecurity and the global infrastructure. Now is a great time to be thinking about where your data is and if it really needs to be there. Only sharing data where necessary can be a huge step towards reducing your exposure to risk.
+
+### About This Site
+
+This site was built and researched without using AI.
