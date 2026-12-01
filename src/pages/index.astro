@@ -1,11 +1,20 @@
 ---
-import Welcome from '../components/Welcome.astro';
 import Layout from '../layouts/Layout.astro';
+import * as content from '../content/index.md'
+const compiled = await content.compiledContent()
 
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
 ---
 
-<Layout>
-	<Welcome />
+<Layout meta={{title: "Save Face", description: "If your employer requires you to use biometrics for attendance, you can refuse."}} >
+<Fragment set:html={compiled}></Fragment>
+
 </Layout>
+
+<style is:global>
+ h2 {
+	margin-top: 2.5rem;
+ }
+ p {
+	line-height: 1.5
+}
+</style>
